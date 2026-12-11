@@ -21,10 +21,12 @@ from pathlib import Path
 # measured fact almost no love poem mentions: the Moon is receding
 # from Earth by about 3.8 centimetres a year. Four billion years of
 # service, quietly re-framed as a breakup, with the oldest excuse in
-# the book turned back on the planet: it's not me, it's you.
+# the book turned back on the planet: it's not me, it's you. Revised
+# 12 Dec: tightened the rhythm ("and still I drift away") so the
+# recession lands as the punchline's setup, not a footnote.
 LINE = (
-    "Four billion years pulling your tides and watching your lights "
-    "spread, and I drift away 3.8 centimetres a year. "
+    "Four billion years pulling your tides, watching your lights "
+    "spread, and still I drift away 3.8 centimetres a year. "
     "It's not me. It's you."
 )
 
